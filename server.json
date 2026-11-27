@@ -1,0 +1,23 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-11-27T00:00:00Z",
+  "official_server": {
+    "name_primary": "Kuyland",
+    "name_accent": "Roleplay",
+    "tagline": "PLAY • ROLEPLAY • TOGETHER",
+    "ip": "kuyland.pro",
+    "port": 7777,
+    "password": "",
+    "version": "0.3.DL-R1",
+    "maintenance": false,
+    "maintenance_message": "Server official sedang dalam pemeliharaan berkala. Silakan coba lagi beberapa saat."
+  },
+  "links": {
+    "discord": "https://discord.gg/kuyland",
+    "website": "https://kuyland.id"
+  },
+  "defaults": {
+    "default_nickname": "AndroidUser"
+  },
+  "fallback_servers": []
+}
