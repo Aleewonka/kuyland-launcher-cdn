@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-27T00:00:00Z",
+  "updated_at": "2026-12-06T10:36:00Z",
   "official_server": {
     "name_primary": "Kuyland",
     "name_accent": "Roleplay",
     "tagline": "PLAY • ROLEPLAY • TOGETHER",
-    "ip": "kuyland.pro",
+    "ip": "43.173.8.122",
     "port": 7777,
     "password": "",
     "version": "0.3.DL-R1",
